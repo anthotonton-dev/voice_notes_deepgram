@@ -1,0 +1,269 @@
+{
+  "name": "Voice Notes → Deepgram → Claude → GitHub + Obsidian v2",
+  "nodes": [
+    {
+      "id": "vn2-001",
+      "name": "Telegram Trigger",
+      "type": "n8n-nodes-base.telegramTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        -208,
+        0
+      ],
+      "parameters": {
+        "updates": [
+          "message"
+        ],
+        "additionalFields": {}
+      },
+      "credentials": {
+        "telegramApi": {
+          "id": "07TS25MfPEBPN29O",
+          "name": "Telegram account 10"
+        }
+      }
+    },
+    {
+      "id": "vn2-002",
+      "name": "Get Voice File",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "resource": "file",
+        "fileId": "={{ $json.message.voice.file_id }}",
+        "additionalFields": {}
+      },
+      "credentials": {
+        "telegramApi": {
+          "id": "07TS25MfPEBPN29O",
+          "name": "Telegram account 10"
+        }
+      }
+    },
+    {
+      "id": "vn2-003",
+      "name": "Deepgram STT",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        280,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.deepgram.com/v1/listen",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "model",
+              "value": "nova-2"
+            },
+            {
+              "name": "language",
+              "value": "fr"
+            },
+            {
+              "name": "punctuate",
+              "value": "true"
+            },
+            {
+              "name": "smart_format",
+              "value": "true"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Token d9f182e6b2c735618b6fa8600c25f83f3d7a0d18"
+            },
+            {
+              "name": "Content-Type",
+              "value": "audio/mpeg"
+            }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "binaryData",
+        "inputDataFieldName": "data",
+        "options": {}
+      }
+    },
+    {
+      "id": "vn2-004",
+      "name": "Claude - Structure Note",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        560,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.anthropic.com/v1/messages",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "anthropic-version",
+              "value": "2023-06-01"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\"model\": \"claude-sonnet-4-20250514\", \"max_tokens\": 4096, \"system\": \"Tu es un assistant spécialisé dans la transformation de notes vocales en notes structurées pour Obsidian.\\n\\nRègles de formatage :\\n- Titre : court, descriptif, max 6 mots, sans point final\\n- Tags : 3-5 tags, minuscules, tirets si besoin (#gestion-projet)\\n- Idées : une par ligne, phrases complètes et claires\\n- Actions : toujours avec - [ ], verbe d'action, concrètes\\n- Liens : uniquement si pertinent, format [[Nom du concept]]\\n\\nAdaptabilité :\\n- Si pas d'actions → omettre la section Actions\\n- Si pas de liens évidents → omettre la section Liens\\n- Si note très courte → simplifier mais garder titre et tags\\n- Si plusieurs sujets → séparer en sous-sections avec ###\\n\\nRéponds UNIQUEMENT avec le Markdown pur. Pas de préambule.\", \"messages\": [{\"role\": \"user\", \"content\": \"Transforme cette transcription en note Obsidian structurée.\\n\\nFormat :\\n# [Titre]\\n\\nTags: #tag1 #tag2\\n\\n## 💡 Idées principales\\n- Idée\\n\\n## ✅ Actions\\n- [ ] Action\\n\\n## 🔗 Liens connexes\\n- [[Concept]]\\n\\n---\\n*Note vocale • {{ $now.format('yyyy-MM-dd HH:mm') }}*\\n\\nTranscription :\\n{{ $json.results.channels[0].alternatives[0].transcript }}\"}]}",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "0eAYER4b9u2prGd1",
+          "name": "Anthropic Claude API"
+        }
+      }
+    },
+    {
+      "id": "vn2-005",
+      "name": "Format Note",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        840,
+        0
+      ],
+      "parameters": {
+        "jsCode": "const c = $input.item.json.content[0].text;\nconst now = new Date();\nconst p = n => String(n).padStart(2,'0');\nconst d = `${now.getFullYear()}-${p(now.getMonth()+1)}-${p(now.getDate())}`;\nconst t = `${p(now.getHours())}-${p(now.getMinutes())}-${p(now.getSeconds())}`;\nconst fn = `${d}_${t}_voice-note.md`;\nreturn {json:{noteContent:c,filename:fn,fullPath:`Inbox/${fn}`,chatId:String($('Telegram Trigger').item.json.message.chat.id)}};"
+      }
+    },
+    {
+      "id": "vn2-006",
+      "name": "Save to GitHub",
+      "type": "n8n-nodes-base.github",
+      "typeVersion": 1,
+      "position": [
+        1120,
+        0
+      ],
+      "parameters": {
+        "resource": "file",
+        "owner": "anthotonton-dev",
+        "repository": "obsidian",
+        "filePath": "={{ $json.fullPath }}",
+        "fileContent": "={{ $json.noteContent }}",
+        "commitMessage": "={{ 'voice: ' + $json.filename }}"
+      },
+      "credentials": {
+        "githubApi": {
+          "id": "zVLrmPrKZpPL6p20",
+          "name": "GitHub - obsidian-vault"
+        }
+      }
+    },
+    {
+      "id": "vn2-007",
+      "name": "Telegram Confirmation",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1400,
+        0
+      ],
+      "parameters": {
+        "chatId": "={{ $('Format Note').item.json.chatId }}",
+        "text": "=✅ Note dans Obsidian !\n\n📁 `{{ $('Format Note').item.json.filename }}`\n\n{{ $('Format Note').item.json.noteContent.substring(0, 600) }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "parse_mode": "Markdown"
+        }
+      },
+      "credentials": {
+        "telegramApi": {
+          "id": "07TS25MfPEBPN29O",
+          "name": "Telegram account 10"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Telegram Trigger": {
+      "main": [
+        [
+          {
+            "node": "Get Voice File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get Voice File": {
+      "main": [
+        [
+          {
+            "node": "Deepgram STT",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Deepgram STT": {
+      "main": [
+        [
+          {
+            "node": "Claude - Structure Note",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claude - Structure Note": {
+      "main": [
+        [
+          {
+            "node": "Format Note",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format Note": {
+      "main": [
+        [
+          {
+            "node": "Save to GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save to GitHub": {
+      "main": [
+        [
+          {
+            "node": "Telegram Confirmation",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "callerPolicy": "workflowsFromSameOwner",
+    "availableInMCP": false
+  }
+}
