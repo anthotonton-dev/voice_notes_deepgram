@@ -1,0 +1,962 @@
+{
+ "_note": "JEU D'EXEMPLE FICTIF — remplacer par les vraies données de veille.",
+ "brand": "LIYA Intelligence",
+ "tagline": "La veille IA qui garde l'essentiel.",
+ "month": "2026-09",
+ "releases": [
+  {
+   "name": "Nimbus R1 Pro",
+   "org": "Stratus Labs",
+   "date": "2026-04-04",
+   "major": false
+  },
+  {
+   "name": "Orrery 3.5 Flash",
+   "org": "Orrery",
+   "date": "2026-04-04",
+   "major": false
+  },
+  {
+   "name": "Ondine 2 8B",
+   "org": "Ondine Labs",
+   "date": "2026-04-08",
+   "major": false
+  },
+  {
+   "name": "Wren 4 Vision",
+   "org": "Wren AI",
+   "date": "2026-04-11",
+   "major": false
+  },
+  {
+   "name": "Atlas 3.5 Edge",
+   "org": "Meridian AI",
+   "date": "2026-04-14",
+   "major": false
+  },
+  {
+   "name": "Gemma 4 Reason",
+   "org": "Google DeepMind",
+   "date": "2026-04-17",
+   "major": false
+  },
+  {
+   "name": "Aster K2 Pro",
+   "org": "Aster Research",
+   "date": "2026-04-17",
+   "major": false
+  },
+  {
+   "name": "Aster 4 Pro",
+   "org": "Aster Research",
+   "date": "2026-04-18",
+   "major": true
+  },
+  {
+   "name": "Larkspur K2 Max",
+   "org": "Larkspur",
+   "date": "2026-04-18",
+   "major": false
+  },
+  {
+   "name": "Quill 5 Turbo",
+   "org": "Quillmind",
+   "date": "2026-04-19",
+   "major": false
+  },
+  {
+   "name": "Fjord X Max",
+   "org": "Fjord Labs",
+   "date": "2026-04-20",
+   "major": false
+  },
+  {
+   "name": "Nimbus 4 Edge",
+   "org": "Stratus Labs",
+   "date": "2026-04-20",
+   "major": false
+  },
+  {
+   "name": "Ondine 4.1 Pro",
+   "org": "Ondine Labs",
+   "date": "2026-04-21",
+   "major": false
+  },
+  {
+   "name": "Atlas R1 8B",
+   "org": "Meridian AI",
+   "date": "2026-04-24",
+   "major": false
+  },
+  {
+   "name": "Ember 2.5 Audio",
+   "org": "Ember AI",
+   "date": "2026-04-25",
+   "major": true
+  },
+  {
+   "name": "Ferro R1 8B",
+   "org": "Ferro AI",
+   "date": "2026-04-26",
+   "major": true
+  },
+  {
+   "name": "Atlas K2 Instruct",
+   "org": "Meridian AI",
+   "date": "2026-04-27",
+   "major": false
+  },
+  {
+   "name": "Ember 4.1 8B",
+   "org": "Ember AI",
+   "date": "2026-04-28",
+   "major": false
+  },
+  {
+   "name": "Ferro K2",
+   "org": "Ferro AI",
+   "date": "2026-04-29",
+   "major": true
+  },
+  {
+   "name": "Sable 3.1 Turbo",
+   "org": "Sable Systems",
+   "date": "2026-04-29",
+   "major": false
+  },
+  {
+   "name": "Larkspur 4.1 Max",
+   "org": "Larkspur",
+   "date": "2026-05-02",
+   "major": false
+  },
+  {
+   "name": "Larkspur X 8B",
+   "org": "Larkspur",
+   "date": "2026-05-04",
+   "major": false
+  },
+  {
+   "name": "Cirrus 4.1 Audio",
+   "org": "Stratus Labs",
+   "date": "2026-05-04",
+   "major": false
+  },
+  {
+   "name": "Basalt 3.5 Instruct",
+   "org": "Basalt AI",
+   "date": "2026-05-05",
+   "major": false
+  },
+  {
+   "name": "Nimbus 2 Turbo",
+   "org": "Stratus Labs",
+   "date": "2026-05-08",
+   "major": false
+  },
+  {
+   "name": "Umber R1 70B",
+   "org": "Umber Labs",
+   "date": "2026-05-14",
+   "major": false
+  },
+  {
+   "name": "Cirrus K2 8B",
+   "org": "Stratus Labs",
+   "date": "2026-05-15",
+   "major": false
+  },
+  {
+   "name": "Mistral 3.1 Instruct",
+   "org": "Brise",
+   "date": "2026-05-16",
+   "major": false
+  },
+  {
+   "name": "Zephyr 5 70B",
+   "org": "Zephyr Lab",
+   "date": "2026-05-16",
+   "major": true
+  },
+  {
+   "name": "Ferro 5 Audio",
+   "org": "Ferro AI",
+   "date": "2026-05-17",
+   "major": false
+  },
+  {
+   "name": "Larkspur X Mini",
+   "org": "Larkspur",
+   "date": "2026-05-20",
+   "major": false
+  },
+  {
+   "name": "Delta 3.5 Nano",
+   "org": "Delta Nine",
+   "date": "2026-05-21",
+   "major": false
+  },
+  {
+   "name": "Ondine 2.5 70B",
+   "org": "Ondine Labs",
+   "date": "2026-05-22",
+   "major": false
+  },
+  {
+   "name": "Zephyr K2 Instruct",
+   "org": "Zephyr Lab",
+   "date": "2026-05-23",
+   "major": false
+  },
+  {
+   "name": "Ondine 3 Audio",
+   "org": "Ondine Labs",
+   "date": "2026-05-23",
+   "major": false
+  },
+  {
+   "name": "Delta 5 Pro",
+   "org": "Delta Nine",
+   "date": "2026-05-23",
+   "major": true
+  },
+  {
+   "name": "Umber 3.5 8B",
+   "org": "Umber Labs",
+   "date": "2026-05-27",
+   "major": false
+  },
+  {
+   "name": "Mistral 2.5 Vision",
+   "org": "Brise",
+   "date": "2026-05-28",
+   "major": true
+  },
+  {
+   "name": "Aster 4.1 Turbo",
+   "org": "Aster Research",
+   "date": "2026-05-29",
+   "major": false
+  },
+  {
+   "name": "Ondine 2 Pro",
+   "org": "Ondine Labs",
+   "date": "2026-05-29",
+   "major": false
+  },
+  {
+   "name": "Nimbus 5 Pro",
+   "org": "Stratus Labs",
+   "date": "2026-05-29",
+   "major": false
+  },
+  {
+   "name": "Tamarin 3.1 Lite",
+   "org": "Tamarin AI",
+   "date": "2026-05-31",
+   "major": true
+  },
+  {
+   "name": "Kestrel R1 Max",
+   "org": "Kestrel Systems",
+   "date": "2026-06-01",
+   "major": false
+  },
+  {
+   "name": "Halden 4.1 Coder",
+   "org": "Halden Research",
+   "date": "2026-06-02",
+   "major": false
+  },
+  {
+   "name": "Gemma 3 Max",
+   "org": "Google DeepMind",
+   "date": "2026-06-04",
+   "major": false
+  },
+  {
+   "name": "Ferro 4.1 Reason",
+   "org": "Ferro AI",
+   "date": "2026-06-05",
+   "major": false
+  },
+  {
+   "name": "Cirrus 3 Vision",
+   "org": "Stratus Labs",
+   "date": "2026-06-05",
+   "major": false
+  },
+  {
+   "name": "Atlas 2 Flash",
+   "org": "Meridian AI",
+   "date": "2026-06-09",
+   "major": false
+  },
+  {
+   "name": "Atlas 2.5 Mini",
+   "org": "Meridian AI",
+   "date": "2026-06-11",
+   "major": false
+  },
+  {
+   "name": "Delta 4 Edge",
+   "org": "Delta Nine",
+   "date": "2026-06-12",
+   "major": true
+  },
+  {
+   "name": "Gemma 2",
+   "org": "Google DeepMind",
+   "date": "2026-06-16",
+   "major": false
+  },
+  {
+   "name": "Ferro 5 Nano",
+   "org": "Ferro AI",
+   "date": "2026-06-18",
+   "major": false
+  },
+  {
+   "name": "Wren 3.5 70B",
+   "org": "Wren AI",
+   "date": "2026-06-19",
+   "major": false
+  },
+  {
+   "name": "Saffron 2.5 8B",
+   "org": "Saffron AI",
+   "date": "2026-06-19",
+   "major": false
+  },
+  {
+   "name": "Ondine R1 Coder",
+   "org": "Ondine Labs",
+   "date": "2026-06-20",
+   "major": false
+  },
+  {
+   "name": "Kestrel R1 Vision",
+   "org": "Kestrel Systems",
+   "date": "2026-06-21",
+   "major": false
+  },
+  {
+   "name": "Pellucid R1 Nano",
+   "org": "Pellucid",
+   "date": "2026-06-22",
+   "major": false
+  },
+  {
+   "name": "Ondine R1 Lite",
+   "org": "Ondine Labs",
+   "date": "2026-06-22",
+   "major": true
+  },
+  {
+   "name": "Wren 2.5 Reason",
+   "org": "Wren AI",
+   "date": "2026-06-23",
+   "major": false
+  },
+  {
+   "name": "Corvid 3.1 Coder",
+   "org": "Corvid AI",
+   "date": "2026-06-24",
+   "major": true
+  },
+  {
+   "name": "Corvid X Mini",
+   "org": "Corvid AI",
+   "date": "2026-06-25",
+   "major": true
+  },
+  {
+   "name": "Ondine X Vision",
+   "org": "Ondine Labs",
+   "date": "2026-06-25",
+   "major": false
+  },
+  {
+   "name": "Cobalt X",
+   "org": "Cobalt Research",
+   "date": "2026-06-25",
+   "major": false
+  },
+  {
+   "name": "Kestrel X Vision",
+   "org": "Kestrel Systems",
+   "date": "2026-06-28",
+   "major": false
+  },
+  {
+   "name": "Cirrus K2 Turbo",
+   "org": "Stratus Labs",
+   "date": "2026-06-30",
+   "major": false
+  },
+  {
+   "name": "Ondine 2.5 Instruct",
+   "org": "Ondine Labs",
+   "date": "2026-07-03",
+   "major": false
+  },
+  {
+   "name": "Delta 2.5 Vision",
+   "org": "Delta Nine",
+   "date": "2026-07-06",
+   "major": false
+  },
+  {
+   "name": "Tessera 2 Pro",
+   "org": "Tessera Lab",
+   "date": "2026-07-06",
+   "major": false
+  },
+  {
+   "name": "Fjord 5 Nano",
+   "org": "Fjord Labs",
+   "date": "2026-07-06",
+   "major": false
+  },
+  {
+   "name": "Pellucid K2 Coder",
+   "org": "Pellucid",
+   "date": "2026-07-06",
+   "major": false
+  },
+  {
+   "name": "Nimbus 4 Coder",
+   "org": "Stratus Labs",
+   "date": "2026-07-09",
+   "major": true
+  },
+  {
+   "name": "Mistral K2 Vision",
+   "org": "Brise",
+   "date": "2026-07-09",
+   "major": false
+  },
+  {
+   "name": "Orrery R1 Instruct",
+   "org": "Orrery",
+   "date": "2026-07-10",
+   "major": false
+  },
+  {
+   "name": "Larkspur R1 Vision",
+   "org": "Larkspur",
+   "date": "2026-07-10",
+   "major": false
+  },
+  {
+   "name": "Sable 3.5 Instruct",
+   "org": "Sable Systems",
+   "date": "2026-07-12",
+   "major": false
+  },
+  {
+   "name": "Wren K2 Turbo",
+   "org": "Wren AI",
+   "date": "2026-07-13",
+   "major": true
+  },
+  {
+   "name": "Pellucid 3 Flash",
+   "org": "Pellucid",
+   "date": "2026-07-13",
+   "major": false
+  },
+  {
+   "name": "Wren 2 Edge",
+   "org": "Wren AI",
+   "date": "2026-07-14",
+   "major": false
+  },
+  {
+   "name": "Aster 3 Flash",
+   "org": "Aster Research",
+   "date": "2026-07-14",
+   "major": false
+  },
+  {
+   "name": "Ferro 4 Instruct",
+   "org": "Ferro AI",
+   "date": "2026-07-14",
+   "major": false
+  },
+  {
+   "name": "Sable 2.5 Max",
+   "org": "Sable Systems",
+   "date": "2026-07-15",
+   "major": true
+  },
+  {
+   "name": "Gemma 4 Coder",
+   "org": "Google DeepMind",
+   "date": "2026-07-15",
+   "major": true
+  },
+  {
+   "name": "Vireo 3.5 Pro",
+   "org": "Vireo",
+   "date": "2026-07-16",
+   "major": false
+  },
+  {
+   "name": "Nimbus 4.1 Instruct",
+   "org": "Stratus Labs",
+   "date": "2026-07-18",
+   "major": false
+  },
+  {
+   "name": "Pellucid 2 Mini",
+   "org": "Pellucid",
+   "date": "2026-07-22",
+   "major": false
+  },
+  {
+   "name": "Orrery 3.1",
+   "org": "Orrery",
+   "date": "2026-07-25",
+   "major": false
+  },
+  {
+   "name": "Quill 2.5 Flash",
+   "org": "Quillmind",
+   "date": "2026-07-27",
+   "major": false
+  },
+  {
+   "name": "Wren K2 Edge",
+   "org": "Wren AI",
+   "date": "2026-07-28",
+   "major": false
+  },
+  {
+   "name": "Saffron 5 Mini",
+   "org": "Saffron AI",
+   "date": "2026-07-28",
+   "major": false
+  },
+  {
+   "name": "Quill 2.5 Max",
+   "org": "Quillmind",
+   "date": "2026-08-02",
+   "major": true
+  },
+  {
+   "name": "Brume 4.1 Nano",
+   "org": "Brume",
+   "date": "2026-08-04",
+   "major": false
+  },
+  {
+   "name": "Sable 2 Nano",
+   "org": "Sable Systems",
+   "date": "2026-08-07",
+   "major": false
+  },
+  {
+   "name": "Basalt K2 Mini",
+   "org": "Basalt AI",
+   "date": "2026-08-09",
+   "major": false
+  },
+  {
+   "name": "Aster 2.5 Coder",
+   "org": "Aster Research",
+   "date": "2026-08-10",
+   "major": false
+  },
+  {
+   "name": "Tamarin 2.5 Flash",
+   "org": "Tamarin AI",
+   "date": "2026-08-11",
+   "major": false
+  },
+  {
+   "name": "Corvid 3 Edge",
+   "org": "Corvid AI",
+   "date": "2026-08-12",
+   "major": false
+  },
+  {
+   "name": "Tamarin X Max",
+   "org": "Tamarin AI",
+   "date": "2026-08-12",
+   "major": false
+  },
+  {
+   "name": "Nimbus 4.1 Turbo",
+   "org": "Stratus Labs",
+   "date": "2026-08-13",
+   "major": false
+  },
+  {
+   "name": "Mistral 4.1 Reason",
+   "org": "Brise",
+   "date": "2026-08-13",
+   "major": true
+  },
+  {
+   "name": "Atlas 3.1 Audio",
+   "org": "Meridian AI",
+   "date": "2026-08-14",
+   "major": true
+  },
+  {
+   "name": "Wren 3.1 Turbo",
+   "org": "Wren AI",
+   "date": "2026-08-15",
+   "major": false
+  },
+  {
+   "name": "Lumen K2",
+   "org": "Lumen Works",
+   "date": "2026-08-17",
+   "major": false
+  },
+  {
+   "name": "Wren K2 Reason",
+   "org": "Wren AI",
+   "date": "2026-08-20",
+   "major": true
+  },
+  {
+   "name": "Fjord 3.5 Turbo",
+   "org": "Fjord Labs",
+   "date": "2026-08-20",
+   "major": false
+  },
+  {
+   "name": "Tessera 2",
+   "org": "Tessera Lab",
+   "date": "2026-08-22",
+   "major": false
+  },
+  {
+   "name": "Vireo K2 8B",
+   "org": "Vireo",
+   "date": "2026-08-22",
+   "major": false
+  },
+  {
+   "name": "Pellucid 3.5 Nano",
+   "org": "Pellucid",
+   "date": "2026-08-22",
+   "major": false
+  },
+  {
+   "name": "Kestrel X Pro",
+   "org": "Kestrel Systems",
+   "date": "2026-08-23",
+   "major": false
+  },
+  {
+   "name": "Delta 3 Mini",
+   "org": "Delta Nine",
+   "date": "2026-08-24",
+   "major": false
+  },
+  {
+   "name": "Umber K2 Instruct",
+   "org": "Umber Labs",
+   "date": "2026-08-27",
+   "major": false
+  },
+  {
+   "name": "Saffron X Nano",
+   "org": "Saffron AI",
+   "date": "2026-08-28",
+   "major": false
+  },
+  {
+   "name": "Corvid X",
+   "org": "Corvid AI",
+   "date": "2026-08-29",
+   "major": true
+  },
+  {
+   "name": "Umber 3.1 8B",
+   "org": "Umber Labs",
+   "date": "2026-08-30",
+   "major": false
+  },
+  {
+   "name": "Corvid 3.1 Turbo",
+   "org": "Corvid AI",
+   "date": "2026-08-30",
+   "major": false
+  },
+  {
+   "name": "Gemma 4.1 Edge",
+   "org": "Google DeepMind",
+   "date": "2026-08-31",
+   "major": false
+  },
+  {
+   "name": "Ember R1 Max",
+   "org": "Ember AI",
+   "date": "2026-09-01",
+   "major": false
+  },
+  {
+   "name": "Sable 2 Reason",
+   "org": "Sable Systems",
+   "date": "2026-09-02",
+   "major": true
+  },
+  {
+   "name": "Atlas K2 Coder",
+   "org": "Meridian AI",
+   "date": "2026-09-05",
+   "major": false
+  },
+  {
+   "name": "Ferro 2.5 Pro",
+   "org": "Ferro AI",
+   "date": "2026-09-06",
+   "major": false
+  },
+  {
+   "name": "Kestrel 4.1 Nano",
+   "org": "Kestrel Systems",
+   "date": "2026-09-06",
+   "major": false
+  },
+  {
+   "name": "Larkspur 3.5 Max",
+   "org": "Larkspur",
+   "date": "2026-09-07",
+   "major": true
+  },
+  {
+   "name": "Corvid R1 Vision",
+   "org": "Corvid AI",
+   "date": "2026-09-07",
+   "major": true
+  },
+  {
+   "name": "Lumen 3.5 Max",
+   "org": "Lumen Works",
+   "date": "2026-09-08",
+   "major": false
+  },
+  {
+   "name": "Larkspur 3.5 Edge",
+   "org": "Larkspur",
+   "date": "2026-09-09",
+   "major": true
+  },
+  {
+   "name": "Kestrel 4.1 Vision",
+   "org": "Kestrel Systems",
+   "date": "2026-09-10",
+   "major": false
+  },
+  {
+   "name": "Aster X",
+   "org": "Aster Research",
+   "date": "2026-09-11",
+   "major": false
+  },
+  {
+   "name": "Ember R1 8B",
+   "org": "Ember AI",
+   "date": "2026-09-12",
+   "major": false
+  },
+  {
+   "name": "Pellucid 4 Coder",
+   "org": "Pellucid",
+   "date": "2026-09-12",
+   "major": false
+  },
+  {
+   "name": "Aster K2",
+   "org": "Aster Research",
+   "date": "2026-09-12",
+   "major": false
+  },
+  {
+   "name": "Lumen 4 Turbo",
+   "org": "Lumen Works",
+   "date": "2026-09-14",
+   "major": false
+  },
+  {
+   "name": "Lumen 2 Flash",
+   "org": "Lumen Works",
+   "date": "2026-09-14",
+   "major": false
+  },
+  {
+   "name": "Ferro X",
+   "org": "Ferro AI",
+   "date": "2026-09-15",
+   "major": true
+  },
+  {
+   "name": "Delta 4 Pro",
+   "org": "Delta Nine",
+   "date": "2026-09-15",
+   "major": true
+  },
+  {
+   "name": "Mistral 3.5 Vision",
+   "org": "Brise",
+   "date": "2026-09-16",
+   "major": false
+  },
+  {
+   "name": "Larkspur 3 Lite",
+   "org": "Larkspur",
+   "date": "2026-09-16",
+   "major": true
+  },
+  {
+   "name": "Kestrel 2.5 Nano",
+   "org": "Kestrel Systems",
+   "date": "2026-09-17",
+   "major": false
+  },
+  {
+   "name": "Cobalt 2.5 Pro",
+   "org": "Cobalt Research",
+   "date": "2026-09-18",
+   "major": false
+  },
+  {
+   "name": "Atlas 3.5 Max",
+   "org": "Meridian AI",
+   "date": "2026-09-18",
+   "major": false
+  },
+  {
+   "name": "Umber 2.5 Edge",
+   "org": "Umber Labs",
+   "date": "2026-09-19",
+   "major": true
+  },
+  {
+   "name": "Cobalt 5 Flash",
+   "org": "Cobalt Research",
+   "date": "2026-09-21",
+   "major": false
+  },
+  {
+   "name": "Larkspur K2 Lite",
+   "org": "Larkspur",
+   "date": "2026-09-21",
+   "major": false
+  },
+  {
+   "name": "Delta 4 70B",
+   "org": "Delta Nine",
+   "date": "2026-09-21",
+   "major": false
+  },
+  {
+   "name": "Gemma R1 Edge",
+   "org": "Google DeepMind",
+   "date": "2026-09-22",
+   "major": false
+  },
+  {
+   "name": "Halden 2.5 Pro",
+   "org": "Halden Research",
+   "date": "2026-09-23",
+   "major": false
+  },
+  {
+   "name": "Cirrus 5 Max",
+   "org": "Stratus Labs",
+   "date": "2026-09-26",
+   "major": false
+  },
+  {
+   "name": "Vireo X Lite",
+   "org": "Vireo",
+   "date": "2026-09-26",
+   "major": false
+  },
+  {
+   "name": "Lumen 4 Audio",
+   "org": "Lumen Works",
+   "date": "2026-09-26",
+   "major": false
+  },
+  {
+   "name": "Ferro K2 Nano",
+   "org": "Ferro AI",
+   "date": "2026-09-26",
+   "major": true
+  },
+  {
+   "name": "Saffron X 8B",
+   "org": "Saffron AI",
+   "date": "2026-09-27",
+   "major": false
+  },
+  {
+   "name": "Atlas 4 Coder",
+   "org": "Meridian AI",
+   "date": "2026-09-27",
+   "major": true
+  },
+  {
+   "name": "Basalt 5 Lite",
+   "org": "Basalt AI",
+   "date": "2026-09-27",
+   "major": false
+  },
+  {
+   "name": "Ember 4 Edge",
+   "org": "Ember AI",
+   "date": "2026-09-28",
+   "major": false
+  },
+  {
+   "name": "Pellucid R1 Reason",
+   "org": "Pellucid",
+   "date": "2026-09-29",
+   "major": false
+  },
+  {
+   "name": "Basalt 3 70B",
+   "org": "Basalt AI",
+   "date": "2026-09-29",
+   "major": false
+  },
+  {
+   "name": "Aster R1 Turbo",
+   "org": "Aster Research",
+   "date": "2026-09-30",
+   "major": true
+  },
+  {
+   "name": "Gemini 4 Argon",
+   "org": "Google DeepMind",
+   "date": "2026-09-30",
+   "major": true
+  },
+  {
+   "name": "Delta 2.5 Nano",
+   "org": "Delta Nine",
+   "date": "2026-09-30",
+   "major": false
+  },
+  {
+   "name": "Vireo 5 Instruct",
+   "org": "Vireo",
+   "date": "2026-10-01",
+   "major": true
+  },
+  {
+   "name": "Kestrel K2 Instruct",
+   "org": "Kestrel Systems",
+   "date": "2026-10-02",
+   "major": true
+  }
+ ]
+}
